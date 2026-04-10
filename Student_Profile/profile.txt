@@ -3,3 +3,5 @@ Roll Number: (your roll no)
 Branch: CSE
 Semester: (your sem)
 Email: laibasaleem588@gmail.com
+Phone: 9876543210
+Address: Haryana
